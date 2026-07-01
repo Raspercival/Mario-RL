@@ -1,0 +1,16 @@
+.cctx/
+.claude/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.env
+*.ckpt
+*.chkpt
+*.pt
+*.pth
+*.pdf
